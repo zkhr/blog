@@ -7,6 +7,7 @@ navLinks:
   - 0 0 Home
   - 0 -1 Journal
   - 6 -7 Prev
+  - 7 -6 Next
 ---
 
 I recently set up a new desktop and named it `rotanev`. Let's see why...

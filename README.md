@@ -29,6 +29,9 @@ blog/
 
 ## Running the FE
 
+For a new system, you need to copy over the `fonts/` directory and then run
+`npm install`. Then, going forward:
+
 ```sh
 $ npm start # to just run the server
 $ npm run watch # to also watch for local changes to client, panels, or public.

@@ -1,0 +1,36 @@
+.stacked-bar-chart {
+  background: #0006;
+  display: flex;
+  flex-direction: row-reverse;
+  margin-bottom: 8px;
+  padding-top: 4px;
+}
+
+.bar {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+
+  &:hover {
+    background: #666666;
+  }
+}
+
+.civ5,
+.civ6,
+.civ7 {
+  white-space: nowrap;
+}
+
+.civ5 {
+  background-color: rgb(42, 140, 76);
+}
+
+.civ6 {
+  background-color: rgb(47, 75, 145);
+}
+
+.civ7 {
+  background-color: rgb(75, 27, 126);
+}
