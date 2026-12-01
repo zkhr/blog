@@ -7,6 +7,7 @@ navLinks:
   - 0 0 Home
   - 0 -1 Journal
   - 6 -6 Prev
+  - 7 -5 Next
 ---
 
 The
