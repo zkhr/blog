@@ -11,6 +11,13 @@ A quick look at what I've read recently.
 # 2026
 
 <div class="book">
+  Persepolis Rising
+  <span class="author">by James S. A. Corey</span>
+  <span class="tag year">2017</span>
+  <span class="tag scifi">scifi</span>
+  <span class="tag expanse">expanse</span>
+</div>
+<div class="book">
   Assassin's Apprentice
   <span class="author">by Robin Hobb</span>
   <span class="tag year">1995</span>
