@@ -10,11 +10,17 @@ navLinks:
   - 0 -7 Next
 ---
 
-I put together a minimal website over at [cookbook.lol] to start storing my
-recipes. This is the start of the cookbookbook idea from
-<a class="link" data-x="0" data-y="-6">project ideas i.</a>
+~~I put together a minimal website over at cookbook.lol to start storing my
+recipes.~~
 
-It does a couple cool things:
+```
+NOTE(2026-12-23): I let this stuff lapse, so if there is anything at that domain
+anymore, it isn't me.
+```
+
+This is the start of the cookbookbook idea from
+<a class="link" data-x="0" data-y="-6">project ideas i.</a> It does a couple
+cool things:
 
 - You can track when recipes are variations of other recipes (either on the site
   or from a blog or cookbook)
@@ -32,10 +38,8 @@ There is an existing nginx instance running for this blog which routes traffic
 to new local frontend and backend servers. In the future, we can split one or
 both of these out into their own instances.
 
-The frontend serves all requests to [cookbook.lol]. These requests are served by
-a nodejs server that renders a bunch of closure (aka soy) templates.
+The frontend serves all requests to the domain. These requests are served by a
+nodejs server that renders a bunch of closure (aka soy) templates.
 
 The backend server is a minimal (mostly aip.dev style resource-oriented) API
 implemented in nodejs with postgresql for storage.
-
-[cookbook.lol]: https://cookbook.lol
