@@ -11,6 +11,13 @@ A quick look at what I've read recently.
 # 2026
 
 <div class="book">
+  Tiamat's Wrath
+  <span class="author">by James S. A. Corey</span>
+  <span class="tag year">2019</span>
+  <span class="tag scifi">scifi</span>
+  <span class="tag expanse">expanse</span>
+</div>
+<div class="book">
   Persepolis Rising
   <span class="author">by James S. A. Corey</span>
   <span class="tag year">2017</span>
